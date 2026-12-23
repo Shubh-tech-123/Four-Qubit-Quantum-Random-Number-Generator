@@ -50,7 +50,7 @@ The project uses Hadamard gates to place four qubits into an equal superposition
 The test failed to reject the null hypothesis of a uniform distribution. This means that no statistically significant deviation from uniformity was detected in this simulation.
 
 ## Repository Contents
-- `Four_Qubit_QRNG.ipynb` — Jupyter notebook containing the project implementation and experiments.
+- `Four_Qubit_Quantum_Random_Number_Generator.ipynb` — Jupyter notebook containing the project implementation and experiments.
 - `quantum_random_results.csv` — Experimental measurement frequencies and statistical data.
 
 ## How to Run
